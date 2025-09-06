@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme{
+    /* Color */
+
+    --color-primary: #1560BD;
+    --color-blue: #F5FAFF;
+    --color-blue-two: #E9F3FF;
+    --color-blue-three: rgba(178, 197, 238, 1);
+    --color-blue-four: rgba(246, 249, 255, 1);
+    --color-blue-five: #F6F9FF;
+    --color-blue-six: #EAF1FF;
+    --color-blue-border: #EDF3FF;
+    --color-blue-border-two: #92C3FF;
+
+
+    --color-title: #1D1D1D;
+    --color-label: #AAA8AB;
+    --color-input: #FAFAFA;
+    --color-button-blur: #B2C5EE;
+    --color-button-text: white;
+    --color-remember-me: #7D7D7D;
+    --color-good: #30C075;
+    --color-green-bg: #B2FFD7;
+    --color-green-bg-two: #F4FFF9;
+    --color-green-two: #EFF8F3;
+    --color-green-three: #48BE84;
+    --color-green-four: rgba(237, 255, 246, 1);
+    --color-green-border: rgba(226, 255, 240, 1);
+
+
+    --color-general-text: #11233D;
+    --color-active: #444444;
+    --color-inactive: #717171;
+    --color-light-text: #25272E;
+    --color-light-text-two: #777B82;
+    --color-dashboard-bg: #F1F1F1;
+    --color-title: #333333;
+    --color-button-border-ash: #E7E7E7;
+    --color-green-border: #D1EDDF;
+
+    --color-background: #F4F4F4;
+    --color-gray-background-two: #F5F5F5;
+    --color-gray: #B3B3B3;
+    --color-gray-two: #F2F2F2;
+    --color-gray-three: #FBFBFB;
+    --color-gray-four: #7C7D7E;
+    --color-gray-five: #ECECEE;
+    --color-gray-six: #F9F9F9;
+    --color-gray-seven: #DFDFDF;
+    --color-gray-eight: rgba(241, 241, 241, 1);
+    --color-gray-nine: rgba(231, 231, 231, 1);
+    --color-gray-ten: rgba(68, 68, 68, 1);
+    --color-gray-eleven: rgba(119, 123, 130, 1);
+    --color-gray-twelve: rgba(119, 123, 130, 1);
+    --color-gray-thirteen: #777B82;
+    --color-gray-fourteen: rgba(239, 239, 239, 1);
+    --color-gray-fifteen: rgba(168, 168, 168, 1);
+    --color-gray-sixteen: rgba(242, 242, 242, 1);
+    --color-gray-seventeen: rgba(244, 244, 244, 1);
+    --color-gray-eighteen: rgba(234, 241, 255, 1);
+    --color-gray-ninteen: rgba(209, 209, 209, 1);
+    --color-gray-twenty: rgba(251, 251, 251, 1);
+    --color-gray-twenty-one: #BABABA26;
+    --color-gray-twenty-two: #F5F6FF;
+    --color-gray-twenty-three: #E1E4E9;
+    --color-gray-twenty-four: #95989B;
+  
+
+    --color-gray-border: #E8E8E8;
+    --color-gray-border-two: #EDEDED;
+    --color-gray-border-three: rgba(213, 217, 226, 1);
+    --color-gray-border-four: rgba(237, 237, 237, 1);
+    --color-gray-border-five: rgba(231, 231, 231, 1);
+    --color-gray-border-six: #DADADA;
+    --color-gray-border-seven: #D0D5DD;
+
+
+    --color-red-bg: #FFE6E6;
+    --color-red-bg-two: #CD2828;
+    --color-red-border: #FFABAB;
+    --color-red-text: #FF0000;
+    --color-red-bg-two: #FFEEEE;
+
+    --color-blue-border: #C7E0FF;
+    --color-blue-bg: #E8EEF6;
+
+    --color-table-border: #EAECF0;
+    --color-table-header: #667085;
+    --color-table-data: #101828;
+    --color-table-highlights: #3776C6;
+    --color-table-pagination: #BABABA;
+
+    --color-modal-hover: #F8F8F8;
+    --color-modal-border: #F7F7F7;
+    --color-modal-bg: #FCFCFC;
+
+
+    --color-red-status: #FFECE9;
+    --color-pending-status: #FFF2E9;
+    --color-pending-text: #F65217;
+
+
+    --color-orange: #FB852B;
+    --color-orange-background: #FFF1DE;
+
+
+    /* Font */
+
+    --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+    --font-outfit: 'Outfit', sans-serif;
+}
+
+body{
+    font-family: var(--font-jakarta);
+}
+
+button, a, tr, td, th, h1, p, h2, h3{
+    font-family: var(--font-outfit);
+}
+
+.recharts-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.recharts-legend-icon {
+  border-radius: 6px !important;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  border-radius: 24px;
+}
+
+
+::-webkit-scrollbar-thumb {
+  background-color: #BABABA;
+  border-radius: 24px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+
+
+.react-datepicker__close-icon {
+  background-color: #FFEEEE;
+  border-radius: 50%;
+  padding: 5px; 
+}
+
+.react-datepicker__close-icon::after {
+  color: #FF0000;
+  font-size: 16px;
+}

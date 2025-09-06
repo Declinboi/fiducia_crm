@@ -1,0 +1,56 @@
+import React from "react";
+import { PieChart, Pie, Cell, Tooltip, Legend } from "recharts";
+
+const WonLostLeads = () => {
+  const data = [
+    { name: "Won", value: 65, color: "#00796B" },
+    { name: "Lost", value: 35, color: "#FF0000" },
+  ];
+
+  const total = data.reduce((acc, item) => acc + item.value, 0);
+
+  return (
+    <div className="w-full flex flex-col justify-center items-center h-full">
+      <PieChart width={371} height={450}>
+        <Pie
+          data={data}
+          cx={175}
+          cy={175}
+          innerRadius={70}
+          outerRadius={160}
+          fill="#8884d8"
+          paddingAngle={2}
+          dataKey="value"
+        >
+          {data.map((entry, index) => (
+            <Cell key={`cell-${index}`} fill={entry.color} />
+          ))}
+        </Pie>
+        <Tooltip />
+        <Legend />
+        <text
+          x={185}
+          y={180}
+          textAnchor="middle"
+          dominantBaseline="middle"
+          className="text-xl font-bold"
+        >
+          {total}K
+        </text>
+        <text
+          x={185}
+          y={200}
+          textAnchor="middle"
+          dominantBaseline="middle"
+          className="text-sm"
+        >
+          (100%)
+        </text>
+      </PieChart>
+    </div>
+  );
+};
+
+
+
+export default WonLostLeads;

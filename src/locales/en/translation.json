@@ -1,0 +1,841 @@
+{
+    "common": {
+        "buttons": {
+            "close": "Close",
+            "done": "Done",
+            "cancel": "Cancel",
+            "apply": "Apply",
+            "submit": "Submit",
+            "proceed": "Proceed",
+            "update": "Update",
+            "delete": "Delete",
+            "approve": "Approve",
+            "decline": "Decline",
+            "goBack": "Go back",
+            "reset": "Reset",
+            "saveChanges": "Save changes",
+            "saveAndProceed": "Save and Proceed",
+            "saveForLater": "Save for later",
+            "addNew": "+ Add new",
+            "filters": "Filters",
+            "exportLeadsData": "Export Leads Data",
+            "exportDashboardData": "Export dashboard data",
+            "exportSummaryReport": "Export Summary Report",
+            "addNewLeadCustomer": "+ Add New Lead/Customer",
+            "reviewSelection": "Review selection",
+            "bulkSelect": "Bulk Select",
+            "bulkUpdateLeads": "Bulk Update Leads",
+            "assignLead": "Assign lead",
+            "createNewLead": "Create new lead",
+            "assignToInputter": "Assign to Inputter",
+            "bulkDecline": "Bulk Decline",
+            "bulkApprove": "Bulk Approve",
+            "returnForRework": "Return for Rework",
+            "confirmApproval": "Confirm Approval",
+            "changePriority": "Change priority",
+            "changeStatus": "Change status",
+            "changeDate": "Change date",
+            "deleteLead": "Delete lead",
+            "yesReject": "Yes, Reject",
+            "yesDelete": "Yes, Delete",
+            "yesLogOut": "Yes, Log out",
+            "generateReport": "Generate report",
+            "generateSummaryReport": "Generate summary report",
+            "generateOnboardingReport": "Generate onboarding reports",
+            "generateAuthorizationReport": "Generate Authorization Report",
+            "downloadCSV": "Download CSV",
+            "downloadPDF": "Download PDF",
+            "downloadErrorLog": "Download error log",
+            "sort": "Sort",
+            "checkUploaded": "Check uploaded transactions",
+            "saveUpdatedEntries": "Save updated entries",
+            "trackLeadApplication": "Track Lead Application",
+            "importLeadsData": "Import Leads Data"
+        },
+        "table": {
+            "columns": {
+                "sn": "SN",
+                "leadId": "Lead ID",
+                "customerName": "Customer Name",
+                "companyName": "Company Name",
+                "leadType": "Lead Type",
+                "receivedDate": "Received Date",
+                "submittedDate": "Submitted Date",
+                "leadPriority": "Lead Priority",
+                "priority": "Priority",
+                "status": "Status",
+                "assignedTo": "Assigned to",
+                "actions": "Actions",
+                "contactInfo": "Contact info",
+                "currentWorkflow": "Current workflow",
+                "issues": "Issues",
+                "eta": "ETA",
+                "lastActivity": "Last activity",
+                "documentType": "Document Type",
+                "uploadDate": "Upload Date",
+                "reviewStatus": "Review Status",
+                "comments": "Comments",
+                "statusBeforeReturn": "Status Before Return",
+                "feedbackNotes": "Feedback Notes",
+                "reworkDeadline": "Rework Deadline",
+                "assignedInputter": "Assigned Inputter",
+                "assignedDate": "Assigned Date",
+                "authorizerStatus": "Authorizer Status",
+                "relationshipManager": "Relationship Manager",
+                "startDate": "Start Date",
+                "pendingTask": "Pending Task",
+                "approvalDate": "Approval Date",
+                "employeeName": "Employee name",
+                "leadCount": "Lead count",
+                "percentageTotal": "Percentage total",
+                "metric": "Metric",
+                "metricValue": "Metric Value",
+                "indicatorTrend": "Indicator/Trend",
+                "onboardingDate": "Onboarding Date",
+                "currentStatus": "Current Status",
+                "assignedRM": "Assigned RM",
+                "taskStage": "Task Stage",
+                "leadName": "Lead Name",
+                "createdOn": "Created On",
+                "conversionDate": "Conversion Date",
+                "dateToConvert": "Date to Convert",
+                "invalidEntries": "Invalid entries",
+                "contactNumber": "Contact number",
+                "operationsInputter": "Operations inputter",
+                "rejectedDate": "Rejected Date",
+                "lastUpdatedBy": "Last Updated By",
+                "leadSource": "Lead Source",
+                "docsStatus": "Docs Status",
+                "submissionDate": "Submission Date",
+                "approvalStage": "Approval Stage",
+                "lastActionTimestamp": "Last Action Timestamp",
+                "onboardStatus": "Onboard Status",
+                "statusRemark": "Status Remark",
+                "createdDate": "Created date",
+                "followUpDate": "Follow up date"
+            },
+            "pagination": {
+                "previous": "Previous",
+                "next": "Next",
+                "showingEntries": "Showing {count} of {total} entries",
+                "showingEntriesZero": "Showing 0 of 0 entries"
+            },
+            "status": {
+                "approved": "Approved",
+                "reworkNeeded": "Rework Needed",
+                "needsRework": "Needs Rework",
+                "pendingApproval": "Pending Approval",
+                "inProgress": "In progress",
+                "incomplete": "Incomplete",
+                "complete": "Complete",
+                "pending": "Pending",
+                "onHold": "On hold",
+                "resubmitted": "Resubmitted",
+                "overdue": "Overdue",
+                "legalApproved": "Legal Approved",
+                "legalRejected": "Legal Rejected",
+                "pendingCompliance": "Pending Compliance",
+                "pendingLegal": "Pending Legal",
+                "inReview": "In Review",
+                "notSubmitted": "Not submitted"
+            },
+            "priorityLevels": {
+                "high": "High",
+                "medium": "Medium",
+                "low": "Low",
+                "urgent": "Urgent"
+            },
+            "bulkActionsFooter": {
+                "leadsSelected": "{count} leads selected."
+            }
+        },
+        "placeholders": {
+            "quickSearch": "Quick Search",
+            "selectInputter": "Select Inputter",
+            "selectOperationsInputter": "Select Operations Inputter",
+            "addReasonForRejecting": "Add reason for rejecting approval here",
+            "enterText": "Enter text",
+            "enterTask": "Enter task",
+            "dueDate": "Due date",
+            "selectTime": "Time",
+            "selectUser": "Select user",
+            "noFileSelected": "No file selected",
+            "enterCategory": "Enter category",
+            "select": "Select",
+            "email": "Email",
+            "naira": "NGN Naira"
+        },
+        "labels": {
+            "leadId": "Lead ID",
+            "customerName": "Customer Name",
+            "leadType": "Lead Type",
+            "leadPriority": "Lead Priority",
+            "assignment": "Assignment",
+            "operationsInputter": "Operations Inputter",
+            "feedbackNote": "Feedback Note",
+            "reworkFeedback": "Rework Feedback",
+            "reworkDeadline": "Rework Deadline",
+            "leadSource": "Lead Source",
+            "assignedDate": "Assigned Date",
+            "comments": "Comments",
+            "leadDetails": "Lead Details",
+            "submittedDocuments": "Submitted Documents",
+            "contactName": "Contact Name",
+            "mobileNumber": "Mobile Number",
+            "emailAddress": "Email Address",
+            "assignedRelationshipManager": "Assigned relationship manager",
+            "status": "Status",
+            "priority": "Priority",
+            "teamMember": "Team member",
+            "notesComment": "Notes/Comment",
+            "companyRegistrationName": "Company Registration Name",
+            "cacRegistrationNumber": "CAC Registration Number",
+            "companyAddress": "Company Address",
+            "actionDetailsReason": "Action Details/Reason",
+            "actionDate": "Action Date",
+            "followUpAction": "Follow Up Action",
+            "followUpRemark": "Follow Up Remark",
+            "followUpDateTime": "Follow Up Date & Time",
+            "completion": "Completion",
+            "actionTakenBy": "Action Taken By",
+            "leadStatus": "Lead status",
+            "leadDate": "Lead date",
+            "campaignSource": "Campaign source",
+            "dateRangeFrom": "From:",
+            "dateRangeTo": "To:",
+            "dueDateAndTime": "Due date & Time",
+            "schedule": "Schedule",
+            "name": "Name",
+            "dateOfBirth": "Date of Birth",
+            "bvn": "BVN (Bank Verification Number)",
+            "designation": "Designation",
+            "nin": "NIN (National Identification Number)",
+            "nationality": "Nationality",
+            "addressLine1": "Address Line 1",
+            "addressLine2": "Address Line 2",
+            "meansOfIdentification": "Means of Identification",
+            "meansOfIdentificationDeferred": "Means of Identification Deferred",
+            "deferredDate": "Deferred Date",
+            "residentPermitUpload": "Resident Permit (Non-Nigerians) Upload",
+            "residentPermitDeferred": "Resident Permit (Non-Nigerians) Deferred",
+            "currency": "Currency",
+            "bankName": "Bank Name",
+            "sortCodeBranchCode": "Sort Code/ Branch Code",
+            "bankAccountNumberIBAN": "Bank Account Number/ IBAN",
+            "confirmBankAccountNumberIBAN": "Confirm Bank Account Number/ IBAN",
+            "primaryBankAccount": "Primary Bank Account",
+            "customerAccountType": "Customer Account Type",
+            "country": "Country",
+            "alertMode": "Alert Mode",
+            "agreeToTerms": "Agree to Terms and Conditions",
+            "remarks": "Remarks",
+            "accountNumber": "Account Number",
+            "accountName": "Account Name",
+            "telephoneNumber": "Telephone Number",
+            "registerAs": "Register As",
+            "tradingName": "Trading Name",
+            "businessCategory": "Business Category",
+            "businessSector": "Business Sector",
+            "companyType": "Company Type",
+            "annualTurnoverNGN": "Annual Turnover (NGN)",
+            "products": "Products",
+            "assignedRM": "Assigned RM",
+            "taskStage": "Task Stage",
+            "rmName": "RM Name",
+            "armName": "ARM Name",
+            "bySMS": "By SMS",
+            "byEmail": "By Email"
+        },
+        "roles": {
+            "operationAuthorizer": "Operation Authorizer",
+            "legal": "Legal",
+            "compliance": "Compliance",
+            "relationshipManager": "Relationship manager",
+            "operationsInputter": "Operations Inputter"
+        },
+        "navigation": {
+            "dashboard": "Dashboard",
+            "manageLeads": "Manage Leads",
+            "manageReports": "Manage Reports",
+            "helpCenter": "Help Center",
+            "accountSettings": "Account Settings",
+            "verifications": "Verifications"
+        },
+        "general": {
+            "all": "All",
+            "yes": "Yes",
+            "no": "No",
+            "na": "N/A"
+        },
+        "emptyStates": {
+            "noEntryAvailable": "No Entry Available",
+            "noEntryAvailableSubtext": "New entries will be updated here as soon as they are available"
+        },
+        "exportOptions": {
+            "excel": "Export as excel",
+            "pdf": "Export as PDF",
+            "csv": "Export as CSV"
+        },
+        "documentTypes": {
+            "bankStatement": "Bank Statement",
+            "utilityBill": "Utility Bill",
+            "cac": "CAC",
+            "cacCertificate": "CAC Certificate.PDF",
+            "nationalId": "National ID.PNG",
+            "internationalPassport": "International Passport.PDF"
+        },
+        "userTypes": {
+            "suppliers": "Suppliers"
+        }
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "cards": {
+            "totalLeads": "Total Leads",
+            "completedLeads": "Completed Leads",
+            "pendingLeads": "Pending Leads",
+            "reworkLeads": "Rework Leads",
+            "fromLastMonth": "from last month"
+        },
+        "charts": {
+            "leadAssignmentTrend": "Lead Assignment Trend",
+            "leadStatusByEmployeeAssigned": "Lead status by employee - Assigned to",
+            "leadStatusByEmployeeOverall": "Lead status by employee - Overall summary",
+            "onboardingStatusBreakdown": "Onboarding Status Breakdown",
+            "slaComplianceChart": "SLA Compliance Chart",
+            "slaPerformanceTracker": "SLA Performance Tracker",
+            "complianceReviewStatus": "Compliance Review Status",
+            "leadStatusByPercentage": "Lead status by percentage",
+            "leadStatusByCount": "Lead status by count",
+            "wonVsLostLeads": "Won vs. Lost Leads",
+            "leadConversionRateOverTime": "Lead Conversion Rate Over Time",
+            "leadsByStatus": "Leads by Status",
+            "leadByPriority": "Lead by priority",
+            "leadStatusBreakdown": "Lead Status Breakdown"
+        },
+        "legends": {
+            "reworkLeads": "Rework leads",
+            "newLeads": "New leads",
+            "overdueLeads": "Overdue leads",
+            "pendingLeads": "Pending leads",
+            "metSLA": "Met SLA",
+            "nearSLA": "Near SLA",
+            "missedSLA": "Missed SLA",
+            "completedLeads": "Completed leads",
+            "won": "Won",
+            "lost": "Lost",
+            "converted": "Converted",
+            "inProgress": "In progress",
+            "high": "High",
+            "medium": "Medium",
+            "low": "Low",
+            "pending": "Pending",
+            "completed": "Completed",
+            "rework": "Rework"
+        },
+        "createLeadOptions": {
+            "createSingleLead": "Create single lead",
+            "createBulkLead": "Create bulk lead"
+        },
+        "filters": {
+            "title": "Filters",
+            "leadType": "Lead type",
+            "regionCategory": "Region/category",
+            "date": "Date",
+            "timeFilters": {
+                "day": "Day",
+                "week": "Week",
+                "month": "Month"
+            }
+        },
+        "insights": {
+            "title": "User Insight",
+            "mostCommonStatus": "Most Common Lead Status This Week:",
+            "completedDeals": "Completed Deals"
+        },
+        "axisLabels": {
+            "highestToLowest": "Highest to lowest",
+            "lowestToHighest": "Lowest to highest"
+        }
+    },
+    "manageLeads": {
+        "title": "Manage Leads",
+        "subtitle": "Manage leads effectively",
+        "tabs": {
+            "operationsAuthorizerBucketList": "Operations Authorizer Bucket List",
+            "leadsPendingAssignments": "Leads Pending Assignments",
+            "leadsAwaitingApproval": "Leads Awaiting Approval",
+            "leadPendingReworks": "Lead Pending Reworks",
+            "legalTasksBucketList": "Legal Tasks Bucket List",
+            "documentReviewCompliance": "Document Review & Compliance",
+            "legalReviewStatusUpdates": "Legal Review Status Updates",
+            "leadDetailsHistory": "Lead Details & History",
+            "documentReviewValidation": "Document Review & Validation",
+            "nonComplianceCommentsFeedback": "Non-Compliance Comments & Feedback",
+            "awaitingLeads": "Awaiting Leads",
+            "onboardedLeads": "Onboarded Leads",
+            "pendingDocumentUploads": "Pending Document Uploads"
+        },
+        "sections": {
+            "pendingAssignments": {
+                "title": "Leads Pending Assignments",
+                "description": "View all leads waiting to be assigned to Operations Inputters."
+            },
+            "awaitingApproval": {
+                "title": "Leads Awaiting Approval",
+                "description": "View leads submitted by Operations Inputters for final approval."
+            },
+            "pendingRework": {
+                "title": "Leads Pending Rework",
+                "description": "View leads submitted by Operations Inputters for final approval."
+            },
+            "authorizerBucketList": {
+                "title": "Operations Authorizer Bucket List",
+                "description": "View all leads assigned to the Operations Authorizer for action."
+            },
+            "documentReviewValidation": {
+                "title": "Document Review & Validation",
+                "description": "Approve/reject documents & update lead status"
+            },
+            "nonComplianceComments": {
+                "title": "Non-Compliance Comments & Feedback",
+                "description": "Add & track comments for rejected documents"
+            },
+            "legalTasksBucketList": {
+                "title": "Legal Tasks Bucket List",
+                "description": "View full lead information & workflow history"
+            },
+            "legalReviewStatusUpdates": {
+                "title": "Legal Review Status Updates",
+                "description": "Add & track comments for rejected documents"
+            },
+            "leadDetailsHistory": {
+                "title": "Lead Details & History",
+                "description": "View full lead information & workflow history"
+            },
+            "awaitingLeads": {
+                "title": "Awaiting Leads",
+                "description": "Track awaiting lead readiness for onboarding process."
+            },
+            "onboardedLeads": {
+                "title": "Onboarded Leads",
+                "description": "View and manage onboarded leads, add new leads and export data"
+            },
+            "pendingDocumentUploads": {
+                "title": "Pending Document Uploads",
+                "description": "Manage Leads with pending required document uploads"
+            },
+            "leadReworks": {
+                "title": "Lead Reworks",
+                "description": "Track rejected leads for rework and resubmission"
+            },
+            "documentReviewCompliance": {
+                "title": "Document Review & Compliance",
+                "description": "Approve/reject documents & update lead status"
+            }
+        },
+        "actions": {
+            "assign": "Assign",
+            "approveLead": "Approve Lead",
+            "rejectLead": "Reject Lead",
+            "editDetails": "Edit details",
+            "viewLeadDetails": "View Lead Details",
+            "viewDetails": "View details",
+            "addComment": "Add comment",
+            "editLead": "Edit lead",
+            "assignLead": "Assign lead",
+            "scheduleFollowUp": "Schedule follow up",
+            "proceedForOnboarding": "Proceed for Onboarding",
+            "continueOnboarding": "Continue Onboarding",
+            "deleteLead": "Delete Lead"
+        },
+        "filters": {
+            "title": "FILTER",
+            "sections": {
+                "leadingStatus": "Leading status",
+                "priority": "Priority",
+                "assignedUser": "Assigned user",
+                "date": "Date",
+                "followUp": "Follow up",
+                "status": "Status",
+                "approvalStage": "Approval Stage"
+            },
+            "dateOptions": {
+                "today": "Today",
+                "thisWeek": "This week",
+                "customRange": "Custom range"
+            }
+        },
+        "followUpPopover": {
+            "title": "Follow up task",
+            "timeOptions": [
+                "08:00",
+                "08:30",
+                "09:00",
+                "09:30",
+                "10:00"
+            ]
+        },
+        "filterDropdowns": {
+            "leadStatus": "Lead Status",
+            "status": "Status",
+            "approvalStage": "Approval Stage",
+            "statusOptions": {
+                "all": "All",
+                "inProgress": "In Progress",
+                "awaitingFollowUp": "Awaiting Follow up"
+            }
+        }
+    },
+    "manageReports": {
+        "title": "Manage Reports",
+        "tabs": {
+            "onboardingReports": "Onboarding Reports",
+            "leadsSummaryReports": "Leads Summary Reports",
+            "conversionStatistics": "Conversion Statistics"
+        },
+        "onboarding": {
+            "cards": {
+                "totalOnboarded": "Total onboarded",
+                "pendingApprovals": "Pending approvals",
+                "rejectedProfiles": "Rejected profiles"
+            },
+            "tableTitle": "Reports table",
+            "tableSubtitle": "Delve into your reports effectively",
+            "filters": {
+                "userType": "User type"
+            }
+        },
+        "leadsSummary": {
+            "cards": {
+                "totalLeadsCreated": "Total leads created",
+                "totalLeadsConverted": "Total leads converted",
+                "totalLeadsLost": "Total leads lost",
+                "avgLeadConversionTime": "Avg. lead conversion time"
+            }
+        },
+        "conversionStatistics": {
+            "metrics": {
+                "conversionRate": "Conversion rate",
+                "leadsWon": "Leads won",
+                "leadsLost": "Leads lost",
+                "avgConversionTime": "Avg. lead conversion time",
+                "medianConversionTime": "Median conversion time"
+            },
+            "trends": {
+                "decreaseLastMonth": "decrease last month",
+                "increaseLastMonth": "increase last month"
+            },
+            "filters": {
+                "title": "SUMMARY REPORT",
+                "leadStatus": "Lead status",
+                "leadPriority": "Lead priority",
+                "leadDate": "Lead date",
+                "campaignSource": "Campaign source",
+                "campaignSources": {
+                    "socialMedia": "Social media",
+                    "website": "Website",
+                    "referral": "Referral"
+                }
+            }
+        },
+        "generateReportModal": {
+            "title": "GENERATE REPORT",
+            "labels": {
+                "selectUserType": "Select user type",
+                "date": "Date",
+                "status": "Status"
+            }
+        }
+    },
+    "modals": {
+        "assignReviewLeads": {
+            "title": "Assign & Review Leads",
+            "selectedLeads": "Selected leads",
+            "descriptionAssign": "Review selected leads before assigning to team member",
+            "descriptionPriority": "Review selected leads before changing priority",
+            "descriptionStatus": "Review selected leads before changing status",
+            "descriptionDate": "Review selected leads before changing date",
+            "descriptionDelete": "Review selected leads before deleting",
+            "descriptionApproveDecline": "Review selected leads before approving/declining",
+            "bulkActions": {
+                "assignedSelectedTo": "Assigned selected to",
+                "assignLeadTo": "Assign lead to",
+                "changeStatusTo": "Change status to",
+                "changeDateTo": "Change date to",
+                "deleteLead": "Delete lead",
+                "changePriorityTo": "Change priority to"
+            },
+            "calendar": {
+                "previousMonth": "<",
+                "nextMonth": ">",
+                "selectCustomDate": "Select custom date",
+                "days": [
+                    "Mo",
+                    "Tu",
+                    "We",
+                    "Th",
+                    "Fr",
+                    "Sa",
+                    "Su"
+                ]
+            },
+            "errors": {
+                "noTeamMemberSelected": "No team member selected"
+            }
+        },
+        "assignLead": {
+            "title": "Assign Lead",
+            "errors": {
+                "pleaseSelectInputter": "Please select an inputter to assign lead"
+            }
+        },
+        "rejectLeadApproval": {
+            "title": "Reject Lead Approval",
+            "message": "Once rejected, lead will be returned for rework."
+        },
+        "leadPendingRework": {
+            "title": "Lead Pending Rework"
+        },
+        "leadHistory": {
+            "title": "Lead History",
+            "statusTag": "In progress",
+            "workflowApprovalHistory": "Workflow Approval History",
+            "steps": {
+                "onboardedBy": "Onboarded by",
+                "inputterApproval": "Inputter Approval",
+                "legalApproval": "Legal Approval"
+            }
+        },
+        "onboardingReportPreview": {
+            "title": "Onboarding Report",
+            "previewTag": "Preview",
+            "onboardingOverview": "Onboarding Overview",
+            "lastUpdated": "Last Updated"
+        },
+        "documentPreview": {
+            "title": "Document Preview"
+        },
+        "documentDetails": {
+            "title": "Document Details"
+        },
+        "confirmDelete": {
+            "title": "Confirm you want to delete selected leads?",
+            "message": "This move cannot be undone."
+        },
+        "confirmLogOut": {
+            "title": "Confirm Log Out?",
+            "message": "You will have to log back in to continue"
+        },
+        "editLeadDetails": {
+            "title": "Edit Lead Details",
+            "nav": {
+                "basicDetails": "Basic Details",
+                "contactPersonDetails": "Contact Person Details",
+                "actionFollowUp": "Action & Follow Up"
+            },
+            "sections": {
+                "actionFollowUp": "Action & Follow Up",
+                "contactPersonDetails": "Contact Person Details",
+                "basicDetails": "Basic Details"
+            }
+        },
+        "newLeadOnboarding": {
+            "title": "New Lead Onboarding Details",
+            "singleTitle": "Single Lead Onboarding Details",
+            "nav": {
+                "basicDetails": "Basic Details",
+                "contactPersonDetails": "Contact Person Details",
+                "beneficiaryOwnerDetails": "Beneficiary Owner Details",
+                "bankAccountDetails": "Bank Account Details",
+                "virtualAccountDetails": "Virtual Account Details",
+                "userManagerDetails": "User Manager Details",
+                "summaryPreview": "Summary & Preview"
+            },
+            "sections": {
+                "basicDetails": "Basic Details",
+                "contactPersonDetails": "Contact Person Details",
+                "beneficiaryOwnerDetails": "Beneficiary Owner Details",
+                "bankAccountDetails": "Bank Account Details",
+                "virtualAccountDetails": "Virtual Account Details",
+                "userManagerDetails": "User Manager Details",
+                "summaryPreview": "Lead Summary & Preview"
+            },
+            "summary": {
+                "detailsCategory": "Details Category",
+                "documentsStatus": "Documents Status",
+                "legalStatus": "Legal Status",
+                "complianceStatus": "Compliance Status",
+                "authoriserStatus": "Authoriser Status",
+                "categories": {
+                    "basicDetails": "Basic Details",
+                    "contactPerson": "Contact Person",
+                    "beneficiaryOwner": "Beneficiary Owner",
+                    "bankAccount": "Bank Account",
+                    "virtualAccount": "Virtual Account",
+                    "userManager": "User Manager"
+                }
+            },
+            "warnings": {
+                "duplicateLead": "A lead with the same contact information already exists. Do you want to view the existing lead or proceed with creating a new one?"
+            },
+            "userManagement": {
+                "user1": "User 1",
+                "user2": "User 2"
+            },
+            "beneficiaryOwner": {
+                "director1": "Director 1",
+                "director2": "Director 2"
+            },
+            "registerAsOptions": {
+                "supplier": "Supplier",
+                "buyer": "Buyer",
+                "financier": "Financier"
+            },
+            "productOptions": {
+                "factoring": "Factoring",
+                "reverseFactoring": "Reverse Factoring",
+                "reverseFactoringBuyerInterest": "Reverse Factoring Buyer Interest"
+            },
+            "leadSourceOptions": {
+                "directSelling": "Direct Selling",
+                "buyerReferral": "Buyer referral"
+            },
+            "statusOptions": {
+                "new": "New"
+            },
+            "accountTypeOptions": {
+                "currentAccount": "Current Account"
+            }
+        },
+        "bulkLeadUpload": {
+            "title": "Bulk Lead Onboarding Details",
+            "nav": {
+                "bulkUpload": "Bulk Upload",
+                "validateUpload": "Validate upload"
+            },
+            "uploadArea": {
+                "dragOr": "Drag your files here or",
+                "chooseFile": "choose file",
+                "formats": "Formats: XLS, XLSX, & PDF",
+                "maxSize": "Max size: 23mb",
+                "downloadSample": "Download sample payment file"
+            }
+        },
+        "deleteLeadEntry": {
+            "title": "Delete Lead Entry",
+            "confirmationMessage": "You are about to delete this lead entry with ID {leadId}. This action cannot be undone."
+        },
+        "leadStatusOverallSummary": {
+            "title": "Lead status by employee - Overall summary"
+        }
+    },
+    "notifications": {
+        "pendingNotifications": "Pending Notifications",
+        "unread": "Unread",
+        "placeholder": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore..."
+    },
+    "successMessages": {
+        "leadsAssigned": "Leads Assigned Successfully",
+        "assigneesNotified": "All Assignees will be notified of lead assignment status.",
+        "leadAssignedSingle": "Lead ID {leadId} has been assigned to {assigneeName}. Assignee will be notified of lead assignment status.",
+        "leadApproved": "Lead Approved Successfully",
+        "approvedForOnboarding": "Lead ID {leadId} has been approved for onboarding.",
+        "reportGenerated": "Onboarding Report Generated",
+        "reportGeneratedDownloaded": "Your onboarding report has been generated and downloaded successfully.",
+        "leadDateUpdated": "Lead Date Updated Successfully",
+        "leadDateAssigned": "Lead date has been assigned successfully.",
+        "leadPriorityChanged": "Lead priority has been Changed",
+        "priorityChangeSuccessful": "You have changed the leads priority successfully",
+        "leadDeleted": "Lead has been deleted",
+        "selectedLeadsDeleted": "You have deleted selected Leads",
+        "statusChanged": "Status Changed Successfully",
+        "bulkStatusChanged": "Bulk lead status has been changed successfully.",
+        "leadAssignedBulk": "Lead Assigned Successfully",
+        "selectedLeadsAssignedTo": "Selected leads were assigned {assigneeName}",
+        "followUpScheduled": "Follow up scheduled successfully",
+        "leadAssignedToast": "Lead assigned successfully",
+        "leadDetailsUpdated": "Lead Details Updated Successfully",
+        "detailsUpdateSuccessful": "Lead details has been updated successfully.",
+        "newLeadCreated": "New Lead Created Successfully",
+        "newLeadCreatedDetails": "New lead details has been created successfully.",
+        "leadIdPrefix": "Lead ID:",
+        "bulkLeadUploaded": "Bulk Lead Uploaded Successfully",
+        "bulkLeadCreated": "Bulk lead details has been created successfully.",
+        "leadEntryDeleted": "Lead Entry Deleted Successfully",
+        "leadEntryDeletedDetails": "Lead entry details with ID {leadId} has been successfully deleted.",
+        "leadSubmittedApproval": "Lead Submitted for Approval",
+        "leadSubmittedMessage": "Customer lead details and documents upload has been submitted to Legal & Compliance for further approval",
+        "reportGeneratedToast": "Report generated successfully!"
+    },
+    "validationUpload": {
+        "title": "Validate upload",
+        "backLink": "< Back to dashboard",
+        "cards": {
+            "invalidUserInfo": "Invalid User Information",
+            "successfulUploads": "Successful Upload Entries",
+            "failedRecords": "Failed Records"
+        },
+        "actions": {
+            "reviewInvalid": "Review invalid entries",
+            "viewMissing": "View missing entries",
+            "assignLead": "Assign lead"
+        },
+        "modals": {
+            "reviewInvalid": {
+                "title": "Review invalid entries",
+                "description": "Click each error entry to make desired changes",
+                "entryDetails": "Entry Details"
+            },
+            "viewMissing": {
+                "title": "View missing entries",
+                "description": "Fill missing entries by clicking on the field with a red dash",
+                "entryDetails": "Entry Details"
+            }
+        },
+        "sort": {
+            "title": "SORT",
+            "options": {
+                "leadId": "Lead ID",
+                "leadName": "Lead name",
+                "leadStatus": "Lead status",
+                "leadPriority": "Lead priority",
+                "createdDate": "Created date",
+                "followUpDate": "Follow up date",
+                "operationsInputter": "Operations inputter"
+            },
+            "direction": {
+                "ascending": "Ascending",
+                "descending": "Descending",
+                "nearest": "Nearest"
+            }
+        },
+        "filters": {
+            "title": "FILTER"
+        }
+    },
+    "totalLeadsPage": {
+        "title": "Total leads",
+        "backLink": "< Back to dashboard",
+        "cardTitle": "Total Leads",
+        "sort": {
+            "title": "SORT",
+            "options": {
+                "leadId": "Lead ID",
+                "leadName": "Lead name"
+            },
+            "direction": {
+                "ascending": "Ascending",
+                "nearest": "Nearest"
+            }
+        },
+        "filters": {
+            "title": "FILTER",
+            "sections": {
+                "leadingStatus": "Leading status",
+                "priority": "Priority",
+                "followUp": "Follow up"
+            }
+        }
+    }
+}

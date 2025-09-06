@@ -1,0 +1,42 @@
+export const leadReworks = [
+    {
+        id: 1,
+        leadId: 40521,
+        customerName: "FIDUCIA DIGITAL REGISTRY SOLUTIONS LIMITED",
+        statusBefore: 'Legal Approved',
+        feedbackNotes: 'Incorrect Address Proof	',
+        deadline: '2025-02-01',
+    },
+    {
+        id: 2,
+        leadId: 40521,
+        customerName: "NIGERIAN NATIONAL PETROLEUM COMPANY LIMITED",
+        statusBefore: 'Legal Approved',
+        feedbackNotes: 'Incorrect Address Proof	',
+        deadline: '2025-02-01',
+    },
+    {
+        id: 3,
+        leadId: 40521,
+        customerName: "DAIPEM INTEGRATED LIMITED",
+        statusBefore: 'Legal Approved',
+        feedbackNotes: 'Incorrect Address Proof	',
+        deadline: '2025-02-01',
+    },
+    {
+        id: 4,
+        leadId: 40521,
+        customerName: "TOTALENERGIES EP NIGERIA LIMITED",
+        statusBefore: 'Legal Approved',
+        feedbackNotes: 'Incorrect Address Proof	',
+        deadline: '2025-02-01',
+    },
+    {
+        id: 5,
+        leadId: 40521,
+        customerName: "FIDUCIA DIGITAL REGISTRY SOLUTIONS LIMITED",
+        statusBefore: 'Legal Approved',
+        feedbackNotes: 'Incorrect Address Proof	',
+        deadline: '2025-02-01',
+    },
+]
